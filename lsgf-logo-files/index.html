@@ -34,7 +34,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans KR'
 <h1 class="lock"><span class="s">Long steady</span> <span class="b">GOOD</span><br><span class="b">FEELING</span></h1>
 <p class="intro">로고 원본 파일이에요. .ai는 일러스트레이터에서 바로 열 수 있고, 모든 글자는 아웃라인 처리되어 폰트가 없어도 돼요. PDF로 먼저 확인해 보세요.</p>
 </div>
-<p class="help">다운로드를 누르면 바로 저장돼요. .ai 파일은 일러스트레이터에서 열어 편집할 수 있어요. <a href="LSGF_logo_files.zip" download style="color:inherit;font-weight:500">전체 한 번에 받기 (zip)</a></p>
+<p class="help">다운로드를 누르면 바로 저장돼요. PNG는 배경이 투명하고 여백이 없어요. .ai 파일은 일러스트레이터에서 열어 편집할 수 있어요. <a href="LSGF_logo_files.zip" download style="color:inherit;font-weight:500">전체 한 번에 받기 (zip)</a></p>
 <div style="display:none">
 </div>
 </header>
@@ -79,21 +79,23 @@ a.open{color:var(--ink);font:500 13px 'Noto Sans KR',sans-serif;text-underline-o
 {
 const LOGOS=[
   {name:'Wordmark',ko:'기본 로고 (2줄)',spec:'로고 100 × 23.48 mm · 대지 110 × 33.48 mm · #111111',plates:[['l','prev_wordmark.png','wm']],
-   files:[['LSGF_wordmark_patch.ai','일러스트 원본 · 패치 제작용'],['LSGF_wordmark_patch.pdf','확인용 PDF']]},
+   files:[['LSGF_wordmark_patch.ai','일러스트 원본 · 패치 제작용'],['LSGF_wordmark_patch.pdf','확인용 PDF'],['LSGF_wordmark_black.png','투명 PNG · 검정 · 가로 1000px · 300dpi'],['LSGF_wordmark_cream.png','투명 PNG · 미색 · 가로 1000px · 300dpi']]},
   {name:'LSGF monogram 01 — one line',ko:'LSGF 01 · 한 줄',spec:'로고 60 × 21.42 mm · 대지 70 × 31.42 mm',plates:[['l','prev_mono.png','wm'],['d','prev_mono_w.png','wm']],
-   files:[['LSGF_monogram_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_monogram_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_monogram_proof.pdf','확인용 PDF (2쪽)']]},
+   files:[['LSGF_monogram_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_monogram_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_monogram_proof.pdf','확인용 PDF (2쪽)'],['LSGF_monogram_01_black.png','투명 PNG · 검정 · 가로 1000px · 300dpi'],['LSGF_monogram_01_cream.png','투명 PNG · 미색 · 가로 1000px · 300dpi']]},
   {name:'LSGF monogram 02 — stacked square',ko:'LSGF 02 · 정사각 스택',spec:'로고 40 × 48.03 mm · 대지 50 × 58.03 mm',plates:[['l','LSGF_monogram_02_stacked_prev.png','sq'],['d','LSGF_monogram_02_stacked_prev_w.png','sq']],
-   files:[['LSGF_monogram_02_stacked_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_monogram_02_stacked_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_monogram_02_stacked_proof.pdf','확인용 PDF (2쪽)']]},
+   files:[['LSGF_monogram_02_stacked_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_monogram_02_stacked_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_monogram_02_stacked_proof.pdf','확인용 PDF (2쪽)'],['LSGF_monogram_02_stacked_black.png','투명 PNG · 검정 · 가로 1000px · 300dpi'],['LSGF_monogram_02_stacked_cream.png','투명 PNG · 미색 · 가로 1000px · 300dpi']]},
   {name:'LSGF monogram 04 — long line',ko:'LSGF 04 · 롱 라인',spec:'로고 70 × 18.48 mm · 대지 80 × 28.48 mm',plates:[['l','LSGF_monogram_04_longline_prev.png','wm'],['d','LSGF_monogram_04_longline_prev_w.png','wm']],
-   files:[['LSGF_monogram_04_longline_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_monogram_04_longline_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_monogram_04_longline_proof.pdf','확인용 PDF (2쪽)']]},
+   files:[['LSGF_monogram_04_longline_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_monogram_04_longline_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_monogram_04_longline_proof.pdf','확인용 PDF (2쪽)'],['LSGF_monogram_04_longline_black.png','투명 PNG · 검정 · 가로 1000px · 300dpi'],['LSGF_monogram_04_longline_cream.png','투명 PNG · 미색 · 가로 1000px · 300dpi']]},
   {name:'Long logo — one line',ko:'한 줄 로고',spec:'로고 150 × 13.56 mm · 대지 160 × 23.56 mm',plates:[['l','prev_oneline.png',''],['d','prev_oneline_w.png','']],
-   files:[['LSGF_long_oneline_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_long_oneline_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_long_oneline_proof.pdf','확인용 PDF (2쪽)']]},
+   files:[['LSGF_long_oneline_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_long_oneline_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_long_oneline_proof.pdf','확인용 PDF (2쪽)'],['LSGF_long_oneline_black.png','투명 PNG · 검정 · 가로 1000px · 300dpi'],['LSGF_long_oneline_cream.png','투명 PNG · 미색 · 가로 1000px · 300dpi']]},
   {name:'Long logo — long line',ko:'롱~ 라인 로고',spec:'로고 200 × 12.31 mm · 대지 210 × 22.31 mm',plates:[['l','prev_longline.png',''],['d','prev_longline_w.png','']],
-   files:[['LSGF_long_line_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_long_line_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_long_line_proof.pdf','확인용 PDF (2쪽)']]},
+   files:[['LSGF_long_line_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_long_line_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_long_line_proof.pdf','확인용 PDF (2쪽)'],['LSGF_long_line_black.png','투명 PNG · 검정 · 가로 1000px · 300dpi'],['LSGF_long_line_cream.png','투명 PNG · 미색 · 가로 1000px · 300dpi']]},
+  {name:'Long logo — long line, 2 lines',ko:'롱~ 라인 로고 (2줄)',spec:'투명 배경 PNG · 여백 없음',plates:[['l','LSGF_long_line_2line_black.png','wm'],['d','LSGF_long_line_2line_cream.png','wm']],
+   files:[['LSGF_long_line_2line_black.png','투명 PNG · 검정 · 가로 1000px · 300dpi'],['LSGF_long_line_2line_cream.png','투명 PNG · 미색 · 가로 1000px · 300dpi']]},
   {name:'Static artwork for print',ko:'Rotating loop',spec:'그래픽 120 × 119.87 mm · 대지 130 × 129.87 mm · 안쪽 얇은 원은 35% 투명도',plates:[['l','LSGF_rotating_loop_prev.png','ring'],['d','LSGF_rotating_loop_prev_w.png','ring']],
-   files:[['LSGF_rotating_loop_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_rotating_loop_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_rotating_loop_proof.pdf','확인용 PDF (2쪽)']]},
+   files:[['LSGF_rotating_loop_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_rotating_loop_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_rotating_loop_proof.pdf','확인용 PDF (2쪽)'],['LSGF_rotating_loop_black.png','투명 PNG · 검정 · 가로 1000px · 300dpi'],['LSGF_rotating_loop_cream.png','투명 PNG · 미색 · 가로 1000px · 300dpi']]},
   {name:'Static artwork for print',ko:'Cycle — four way',spec:'그래픽 120 × 120.13 mm · 대지 130 × 130.13 mm',plates:[['l','LSGF_cycle_four_way_prev.png','ring'],['d','LSGF_cycle_four_way_prev_w.png','ring']],
-   files:[['LSGF_cycle_four_way_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_cycle_four_way_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_cycle_four_way_proof.pdf','확인용 PDF (2쪽)']]}
+   files:[['LSGF_cycle_four_way_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_cycle_four_way_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_cycle_four_way_proof.pdf','확인용 PDF (2쪽)'],['LSGF_cycle_four_way_black.png','투명 PNG · 검정 · 가로 1000px · 300dpi'],['LSGF_cycle_four_way_cream.png','투명 PNG · 미색 · 가로 1000px · 300dpi']]}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('list').innerHTML=LOGOS.map((L,i)=>`
