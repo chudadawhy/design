@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LSGF 로고 파일</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Instrument+Serif:ital@1&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet brand handoff, few words
+   IDEA: a printer's proof sheet — each logo on its own plate with its files listed beneath
+   PICTURE: the logos themselves, large, on cream and on black plates
+   COLOUR and TYPE: cream #EDEBE7 / ink #111111 only; Instrument Serif italic + Archivo, the logo's own lettering
+   LAYOUT: lockup header, then one plate per logo, full width, files as a tidy list */
+:root{color-scheme:light dark;--bg:light-dark(#EDEBE7,#111111);--ink:light-dark(#111111,#EDEBE7);--soft:light-dark(#5E5C58,#A8A59F);--line:light-dark(#CFCCC6,#2E2E2E);--plate:light-dark(#FFFFFF,#1B1B1B)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Noto Sans KR','Archivo',system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px);max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line);padding-bottom:28px}
+.lock{line-height:.88;margin:0;font-weight:400}
+.lock .s{font-family:'Instrument Serif',serif;font-style:italic;font-size:clamp(40px,7vw,84px);letter-spacing:-.035em}
+.lock .b{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(35px,6.2vw,74px);letter-spacing:-.03em}
+.intro{max-width:440px;margin:0;color:var(--soft);font-size:16px}
+</style>
+<header class="band">
+<div class="hd">
+<h1 class="lock"><span class="s">Long steady</span> <span class="b">GOOD</span><br><span class="b">FEELING</span></h1>
+<p class="intro">로고 원본 파일이에요. .ai는 일러스트레이터에서 바로 열 수 있고, 모든 글자는 아웃라인 처리되어 폰트가 없어도 돼요. PDF로 먼저 확인해 보세요.</p>
+</div>
+<p class="help">다운로드를 누르면 바로 저장돼요. .ai 파일은 일러스트레이터에서 열어 편집할 수 있어요. <a href="LSGF_logo_files.zip" download style="color:inherit;font-weight:500">전체 한 번에 받기 (zip)</a></p>
+<div style="display:none">
+</div>
+</header>
+
+<style>
+.logo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);padding-block:clamp(28px,4vw,48px);border-bottom:1px solid var(--line)}
+@media(max-width:760px){.logo{grid-template-columns:minmax(0,1fr)}}
+.plates{display:grid;gap:12px}
+.plate{border-radius:6px;display:flex;align-items:center;justify-content:center;padding:clamp(24px,5vw,56px) clamp(16px,4vw,40px);min-height:180px}
+.plate.l{background:#FFFFFF;border:1px solid var(--line)}
+.plate.d{background:#111111;border:1px solid #2E2E2E}
+.plate img{width:100%;height:auto;display:block}
+.plate.wm img{max-width:420px}
+.plate.sq img{max-width:180px}
+.plate.ring img{max-width:380px}
+h2{font-family:'Archivo',sans-serif;font-weight:800;font-size:clamp(24px,3vw,32px);letter-spacing:-.02em;line-height:1.1;margin:0 0 6px}
+.spec{color:var(--soft);margin:0 0 20px;font-size:15px}
+.files{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.files li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.fn{font-family:'Archivo',sans-serif;font-weight:500;font-size:14px;overflow-wrap:anywhere}
+.fn small{display:block;color:var(--soft);font-family:'Noto Sans KR',sans-serif;font-size:13px}
+a.get{text-decoration:none;display:inline-flex;align-items:center;flex:none;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:700 14px 'Archivo',sans-serif;cursor:pointer}
+a.get:hover{opacity:.85}
+a.get:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+button.get[disabled]{opacity:.45;cursor:default}
+.acts{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:10px;flex:none}
+a.open{color:var(--ink);font:500 13px 'Noto Sans KR',sans-serif;text-underline-offset:3px;min-height:44px;display:inline-flex;align-items:center}
+.help{max-width:640px;color:var(--soft);font-size:15px;margin:14px 0 0}
+.msg{min-height:1.4em;margin:10px 0 0;font-size:14px;color:var(--soft)}
+</style>
+<main class="band" id="list"></main>
+
+<style>
+.ft{color:var(--soft);font-size:14px;display:grid;gap:6px}
+</style>
+<footer class="band ft">
+<p style="margin:0">흰색 버전 파일은 배경이 투명해서 일러스트레이터의 흰 대지 위에서는 보이지 않는 게 정상이에요. 위 미리보기의 검정 판은 확인용이고 파일에는 들어 있지 않아요.</p>
+<p style="margin:0">서체: Instrument Serif, Archivo (SIL Open Font License, 상업적 사용 가능)</p>
+</footer>
+
+<script>
+{
+const LOGOS=[
+  {name:'Wordmark',ko:'기본 로고 (2줄)',spec:'로고 100 × 23.48 mm · 대지 110 × 33.48 mm · #111111',plates:[['l','prev_wordmark.png','wm']],
+   files:[['LSGF_wordmark_patch.ai','일러스트 원본 · 패치 제작용'],['LSGF_wordmark_patch.pdf','확인용 PDF']]},
+  {name:'LSGF monogram 01 — one line',ko:'LSGF 01 · 한 줄',spec:'로고 60 × 21.42 mm · 대지 70 × 31.42 mm',plates:[['l','prev_mono.png','wm'],['d','prev_mono_w.png','wm']],
+   files:[['LSGF_monogram_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_monogram_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_monogram_proof.pdf','확인용 PDF (2쪽)']]},
+  {name:'LSGF monogram 02 — stacked square',ko:'LSGF 02 · 정사각 스택',spec:'로고 40 × 48.03 mm · 대지 50 × 58.03 mm',plates:[['l','LSGF_monogram_02_stacked_prev.png','sq'],['d','LSGF_monogram_02_stacked_prev_w.png','sq']],
+   files:[['LSGF_monogram_02_stacked_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_monogram_02_stacked_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_monogram_02_stacked_proof.pdf','확인용 PDF (2쪽)']]},
+  {name:'LSGF monogram 04 — long line',ko:'LSGF 04 · 롱 라인',spec:'로고 70 × 18.48 mm · 대지 80 × 28.48 mm',plates:[['l','LSGF_monogram_04_longline_prev.png','wm'],['d','LSGF_monogram_04_longline_prev_w.png','wm']],
+   files:[['LSGF_monogram_04_longline_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_monogram_04_longline_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_monogram_04_longline_proof.pdf','확인용 PDF (2쪽)']]},
+  {name:'Long logo — one line',ko:'한 줄 로고',spec:'로고 150 × 13.56 mm · 대지 160 × 23.56 mm',plates:[['l','prev_oneline.png',''],['d','prev_oneline_w.png','']],
+   files:[['LSGF_long_oneline_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_long_oneline_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_long_oneline_proof.pdf','확인용 PDF (2쪽)']]},
+  {name:'Long logo — long line',ko:'롱~ 라인 로고',spec:'로고 200 × 12.31 mm · 대지 210 × 22.31 mm',plates:[['l','prev_longline.png',''],['d','prev_longline_w.png','']],
+   files:[['LSGF_long_line_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_long_line_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_long_line_proof.pdf','확인용 PDF (2쪽)']]},
+  {name:'Static artwork for print',ko:'Rotating loop',spec:'그래픽 120 × 119.87 mm · 대지 130 × 129.87 mm · 안쪽 얇은 원은 35% 투명도',plates:[['l','LSGF_rotating_loop_prev.png','ring'],['d','LSGF_rotating_loop_prev_w.png','ring']],
+   files:[['LSGF_rotating_loop_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_rotating_loop_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_rotating_loop_proof.pdf','확인용 PDF (2쪽)']]},
+  {name:'Static artwork for print',ko:'Cycle — four way',spec:'그래픽 120 × 120.13 mm · 대지 130 × 130.13 mm',plates:[['l','LSGF_cycle_four_way_prev.png','ring'],['d','LSGF_cycle_four_way_prev_w.png','ring']],
+   files:[['LSGF_cycle_four_way_black.ai','검정 #111111 · 밝은 배경용'],['LSGF_cycle_four_way_white.ai','미색 #EDEBE7 · 어두운 배경용'],['LSGF_cycle_four_way_proof.pdf','확인용 PDF (2쪽)']]}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('list').innerHTML=LOGOS.map((L,i)=>`
+<section class="logo" aria-labelledby="h${i}">
+<div class="plates">${L.plates.map(p=>`<div class="plate ${p[0]} ${p[2]}"><img src="${p[1]}" alt="${esc(L.name)} preview on ${p[0]==='l'?'light':'dark'} background"></div>`).join('')}</div>
+<div>
+<h2 id="h${i}">${esc(L.ko)}</h2>
+<p class="spec">${esc(L.name)} · ${esc(L.spec)}</p>
+<ul class="files">${L.files.map(f=>`<li><span class="fn">${esc(f[0])}<small>${esc(f[1])}</small></span><a class="get" href="${esc(f[0])}" download="${esc(f[0])}">다운로드</a></li>`).join('')}</ul>
+<p class="msg" role="status"></p>
+</div>
+</section>`).join('');
+
+}
+</script>
+</body>
+</html>
